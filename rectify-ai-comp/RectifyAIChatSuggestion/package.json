@@ -1,0 +1,22 @@
+{
+  "name": "@rectify-ai/components-rectify-ai-chat-suggestion",
+  "version": "1.0.0",
+  "description": "chat suggestion",
+  "main": "dist/cjs/index.js",
+  "module": "dist/esm/index.js",
+  "files": [
+    "dist"
+  ],
+  "dependencies": {
+    "@rectify-ai/rectify-ai-utilities": "../rectify-ai-utilities/rectify-ai-utility"
+  },
+  "type": "module",
+  "scripts": {
+    "build": "npm run build:cjs && npm run build:esm && cp -R RectifyAIChatSuggestion/assets dist/cjs && cp -R RectifyAIChatSuggestion/assets dist/esm",
+    "build:esm": "tsc",
+    "build:cjs": "tsc --module CommonJS --outDir dist/cjs",
+    "individual-component-update": "sh ./individual-component-update.sh"
+  },
+  "author": "Rectify chat",
+  "license": "MIT"
+}

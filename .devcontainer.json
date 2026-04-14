@@ -1,0 +1,33 @@
+{
+    "name": "Rectify Extension Container", // Name of the development container
+    // "dockerComposeFile": "docker-compose.yml",
+    // "service": "phoenix-dev-pod",
+    "image": "mcr.microsoft.com/devcontainers/javascript-node:18", // Docker image to use for the container
+    "appPort": ["0.0.0.0:19116:10800"], // Port forwarding from the container to the host
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "dbaeumer.vscode-eslint", // ESLint extension for VS Code
+                "EditorConfig.EditorConfig" // EditorConfig extension for VS Code
+            ]
+        }
+    },
+    "remoteUser": "root", // User to use inside the container
+    // The 'workspaceFolder' property is the path VS Code should open by default when
+	// connected. Corresponds to a volume mount in .devcontainer/docker-compose.yml
+	// This initializeCommand runs on host to create a directory for the root user
+    "initializeCommand": "bash -c 'mkdir -p ${localEnv:HOME}/.devpod/.devpod_root' && sudo mkdir -p /var/workspaces && sudo chown $(id -u):$(id -g) /var/workspaces && rm -f /var/workspaces/${containerWorkspaceFolderBasename} && ln -s ${localWorkspaceFolder} /var/workspaces/${containerWorkspaceFolderBasename} && sudo chown -R $(id -u):$(id -g) ${localWorkspaceFolder}",
+    // Command to run after the container is created
+    // && sudo chown -R ubuntu:ubuntu ${localWorkspaceFolder}
+    // Need to first create the right userß
+    "postCreateCommand": "bash -c 'cd ~ && [ -e .nvm ] || tar -zxf /home/root.tgz' && sudo mkdir -p /var/workspaces && sudo ln -s /workspaces/${containerWorkspaceFolderBasename} /var/workspaces/${containerWorkspaceFolderBasename}",
+    "remoteEnv": {
+        // Pass in the host directory for Docker mount commands from inside the container
+        "HOST_PROJECT_PATH": "${localWorkspaceFolder}"
+    },
+    "mounts": [
+        // Mount the host directory to the container
+        "source=${localEnv:HOME}/.devpod/.devpod_root,target=/root,type=bind,consistency=cached"
+    ]
+}
+

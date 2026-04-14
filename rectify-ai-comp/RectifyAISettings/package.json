@@ -1,0 +1,22 @@
+{
+  "name": "@rectify-ai/components-rectify-ai-settings",
+  "version": "1.0.0",
+  "description": "The Rectify AI Settings",
+  "main": "dist/cjs/index.js",
+  "module": "dist/esm/index.js",
+  "files": [
+    "dist"
+  ],
+  "type": "module",
+  "scripts": {
+    "build": "npm run build:cjs && npm run build:esm",
+    "build:esm": "tsc",
+    "build:cjs": "tsc --module CommonJS --outDir dist/cjs",
+    "individual-component-update": "sh ./individual-component-update.sh"
+  },
+  "dependencies": {
+    "@rectify-ai/rectify-ai-utilities": "../rectify-ai-utilities/rectify-ai-utility"
+  },
+  "author": "Rectify AI",
+  "license": "MIT"
+}

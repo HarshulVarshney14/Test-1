@@ -1,0 +1,67 @@
+[
+  {
+    "value": "choose an idea",
+    "label": " Choose an idea",
+    "emojiIcon": "&#128161;"
+  },
+  {
+    "value": "Write a thank you note",
+    "label": "Write a thank you note",
+    "emojiIcon": "✉️ "
+  },
+  {
+    "value": "Ask for an update",
+    "label": "Ask for an update",
+    "emojiIcon": "🔄 "
+  },
+  {
+    "value": "Tell a story",
+    "label": " Tell a story",
+    "emojiIcon": "&#128214;"
+  },
+  {
+    "value": "Write an email",
+    "label": "Write an email",
+    "emojiIcon": "&#128231;"
+  },
+  {
+    "value": "Ask for a favour",
+    "label": " Ask for a favour",
+    "emojiIcon": "&#128591;"
+  },
+  {
+    "value": "Write about your progress report",
+    "label": "Get progress report",
+    "emojiIcon": "&#128202;"
+  },
+  {
+    "value": "Generate ideas for blog post",
+    "label": "Get ideas for blog post",
+    "emojiIcon": "&#128199;"
+  },
+  {
+    "value": "Draft an email or letter",
+    "label": " Draft an email or letter",
+    "emojiIcon": "&#128394;"
+  },
+  {
+    "value": "Request for a leave",
+    "label": "Request for a leave",
+    "emojiIcon": "&#127958;"
+  },
+  {
+    "value": "Draft an outline",
+    "label": " Draft an outline",
+    "emojiIcon": "&#128221;"
+  },
+  {
+    "value": "Give me a project plan",
+    "label": "Give me a project plan",
+    "emojiIcon": "&#128203;"
+  },
+  {
+    "value": "Brainstorming",
+    "label": " Brainstorming",
+    "emojiIcon": "&#129300;"
+  }
+]

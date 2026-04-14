@@ -1,0 +1,22 @@
+{
+  "name": "@rectify-ai/components-rectify-ai-native-ai",
+  "version": "1.0.0",
+  "description": "Rectify AI native ai",
+  "main": "dist/cjs/index.js",
+  "module": "dist/esm/index.js",
+  "files": [
+    "dist"
+  ],
+  "dependencies": {
+    "@rectify-ai/rectify-ai-utilities": "../rectify-ai-utilities/rectify-ai-utility"
+  },
+  "type": "module",
+  "scripts": {
+    "build": "npm run build:cjs && npm run build:esm && cp -R RectifyAINativeAI/assets dist/cjs && cp -R RectifyAINativeAI/assets dist/esm ",
+    "build:esm": "tsc",
+    "build:cjs": "tsc --module CommonJS --outDir dist/cjs",
+    "individual-component-update": "sh ./individual-component-update.sh"
+  },
+  "author": "Rectify AI",
+  "license": "MIT"
+}

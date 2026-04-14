@@ -1,0 +1,19 @@
+[
+  {
+    "value": "Project manager",
+    "label": " Project Manager",
+    "emojiIcon": "&#129491;"
+  },
+  { "value": "team lead", "label": " Team Lead", "emojiIcon": "&#128101;" },
+  {
+    "value": "sales manager",
+    "label": " Sales Manager",
+    "emojiIcon": "&#128188;"
+  },
+  { "value": "legal advisor", "label": " Legal Advisor", "emojiIcon": "⚖️" },
+  {
+    "value": "systems analyst",
+    "label": " Systems Analyst",
+    "emojiIcon": "&#128421;"
+  }
+]

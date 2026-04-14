@@ -1,0 +1,8 @@
+[
+  { "value": "choose", "label": "Choose" },
+  { "value": "Project manager", "label": "Project Manager" },
+  { "value": "team lead", "label": "Team Lead" },
+  { "value": "sales manager", "label": "Sales Manager" },
+  { "value": "legal advisor", "label": "Legal Advisor" },
+  { "value": "systems analyst", "label": "Systems Analyst" }
+]
